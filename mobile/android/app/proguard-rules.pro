@@ -1,0 +1,4 @@
+-dontwarn java.awt.**
+-keep class com.sun.jna.** { *; }
+-keepclassmembers class com.sun.jna.** { *; }
+-keep interface com.sun.jna.** { *; }

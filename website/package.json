@@ -1,0 +1,13 @@
+{
+  "name": "kaaval-uthavi-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kaaval Uthavi — Tamil Nadu Police station directory, nearby-station lookup and SOS. Web build reverse-engineered from the com.amtexsystems.kaavaluthavi Android app (v1.0.18).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}

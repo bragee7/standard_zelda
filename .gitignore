@@ -1,0 +1,47 @@
+# dependencies / build output
+node_modules/
+build/
+dist/
+.dart_tool/
+.gradle/
+target/
+*.apk
+*.aab
+*.idsig
+*.apks
+
+# secrets — never commit
+.env
+.env.*
+!.env.example
+config.env
+**/config/config.env
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+google-services.json
+.signpass
+
+# generated / local data
+*.log
+server.err
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+
+# project-local artefacts intentionally kept out of source control
+outputs/
+full_reverse/
+.bla-hardened/
+mobile-hardened/
+deploy/
+.archify/
+.playwright-mcp/
+new ses.md
+old*.md
+oldses.md
+new_sess.md
